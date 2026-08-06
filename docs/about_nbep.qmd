@@ -1,5 +1,6 @@
 ---
 title: "About NBEP"
+lightbox: true
 ---
 
 NBEP is a catalyst for scientific inquiry and collective action to restore and protect water quality, wildlife, and quality of life in the Narragansett Bay region, including Narragansett Bay, Little Narragansett Bay, the Coastal Salt Ponds, and their watersheds. NBEP envisions clean water and habitat to sustain all who live, work and play in the Narragansett Bay region. Hosted by Roger Williams University (RWU), with a staff of five and governed by a 28-member Steering Committee, NBEP is the only partner-led organization pursuing place-based conservation across the three-state Narragansett Bay region of Rhode Island, Massachusetts, and Connecticut.
@@ -12,11 +13,11 @@ NBEP’s shared governance structure, consisting of dedicated staff and interns 
 
 Three Standing Committees—Steering Committee, Executive Committee, and Science Advisory Committee—include partners that represent the States in the region, the US Environmental Protection Agency (EPA) and other interested Federal agencies, local governments, interstate or regional entities, nonprofit conservation organizations, educational institutions, general public, and the host institution (@tbl-committee). As NBEP’s host institution, Roger Williams University administers program funding and provides fiscal and program oversight. Each committee aspires to include a broad representation of interests that reflect the geographic, economic, and cultural diversity of the region.
 
--   **The Steering Committee** is NBEP’s primary governing body and assists the EPA, Host Institution, and NBEP Executive Director with setting the direction for NBEP. The Steering Committee of 28 members serves as a forum for open discussion, consensus building, and collaborative partner decision-making to advance implementation of the NBEP CCMP and mission.
+- **The Steering Committee** is NBEP’s primary governing body and assists the EPA, Host Institution, and NBEP Executive Director with setting the direction for NBEP. The Steering Committee of 28 members serves as a forum for open discussion, consensus building, and collaborative partner decision-making to advance implementation of the NBEP CCMP and mission.
 
--   **The Executive Committee** is a designated subset of eight members of the Steering Committee that offers counsel on major decisions facing the NBEP Executive Director, Steering Committee, or program.
+- **The Executive Committee** is a designated subset of eight members of the Steering Committee that offers counsel on major decisions facing the NBEP Executive Director, Steering Committee, or program.
 
--   **The Science Advisory Committee** provides a forum for NBEP and its partners to examine, discuss, synthesize, and share scientific findings to facilitate integration of science with management decisions, and offers guidance to ensure the scientific integrity of NBEP’s work.
+- **The Science Advisory Committee** provides a forum for NBEP and its partners to examine, discuss, synthesize, and share scientific findings to facilitate integration of science with management decisions, and offers guidance to ensure the scientific integrity of NBEP’s work.
 
 ::: {#tbl-committee}
 |  |
@@ -30,7 +31,7 @@ Three Standing Committees—Steering Committee, Executive Committee, and Science
 | E. Heidi Ricci, Director of Policy and Advocacy, Mass Audubon |
 | Peter Wong, Director, Office of Research and Sponsored Programs, Roger Williams University |
 
-: Executive Committee {#tbl-ec}
+: Executive Committee
 
 |  |
 |:-----------------------------------------------------------------------|
@@ -65,7 +66,7 @@ Three Standing Committees—Steering Committee, Executive Committee, and Science
 | Caitlyn Whittle, Program Officer, U.S. Environmental Protection Agency – Region 1 |
 | Peter Wong, Director, Office of Research and Sponsored Programs, Roger Williams University |
 
-: Steering Committee (\*Executive Committee Member) {#tbl-sc}
+: Steering Committee (\*Executive Committee Member)
 
 |  |
 |:-----------------------------------------------------------------------|
@@ -91,7 +92,7 @@ Three Standing Committees—Steering Committee, Executive Committee, and Science
 | Alicia R. Timme-Laragy, Assistant Professor, School of Public Health and Health Sciences, University of Massachusetts – Amherst |
 | Jamie Vaudrey, Associate Research Professor and Research Coordinator, University of Connecticut and Connecticut National Estuarine Research Reserve |
 
-: Science Advisory Committee {#tbl-sac}
+: Science Advisory Committee
 
 NBEP Standing Committee Members (as of December 2025)
 :::
@@ -104,67 +105,67 @@ Over the past 10 years, NBEP intentionally built upon its identity as a funder o
 
 Guided by science and the shared will of the partnership, NBEP pursues lasting solutions to the region’s interrelated environmental challenges of urbanization, pollution, and a shifting baseline of environmental conditions to improve wildlife habitat and water quality. NBEP catalyzes collective action across geopolitical boundaries by providing collaborative planning services, science synthesis and communication tools, and project funding (@fig-services).
 
-![NBEP Services](images/nbep_services.png){#fig-services fig-alt="Venn diagram with three circles. Circle one: Collaborative planning. Consensus-building, watershed planning, diplomacy. Circle two: Science communication. Science updates, mapping tools, storytelling, workshops. Circle three: Funding. Grants for pre-construcation work."}
+![NBEP Services](images/nbep_services.png){#fig-services fig-alt="Collaborative planning: consensus building, watershed planning, diplomacy. Science communication: science updates, mapping tools, storytelling, workshops. Funding: grants for pre-construcation work."}
 
 **NBEP's Guiding Principles**
 
--   Be bold and maximize sustainable benefits
+- Be bold and maximize sustainable benefits
 
--   Integrate and communicate best-available science for management decisions
+- Integrate and communicate best-available science for management decisions
 
--   Build regional collaboration as a neutral convener of varying perspectives
+- Build regional collaboration as a neutral convener of varying perspectives
 
--   Secure and leverage the unique geopolitical identity of the Narragansett Bay region
+- Secure and leverage the unique geopolitical identity of the Narragansett Bay region
 
--   Support locally-driven capacity and priorities
+- Support locally-driven capacity and priorities
 
--   Focus on storytelling with people and places that demonstrate the importance of conservation
+- Focus on storytelling with people and places that demonstrate the importance of conservation
 
--   Be of service to partners
+- Be of service to partners
 
 ### Collaborative Planning
 
 NBEP pursues independent convening, planning, and consensus-building among diverse groups of partners and communities to address shared issues and opportunities. Key examples of NBEP’s collaborative planning work include:
 
--   The *Blackstone Needs Assessment* project, in which NBEP convened Blackstone River Watershed interests to explore local needs, develop the Blackstone River Watershed Needs Assessment Report [@nbep2021a], and establish a local coordinating organization to lead implementation of the report. As of this document’s publication, the Blackstone Watershed Collaborative is an independent nonprofit organization operating as an impact network to promote learning and coordinate action to solve complex watershed issues that no one organization could solve on its own. This work also provided a replicable model for creating the pre-conditions necessary to advance paired ecosystem and community health in other large and complex watersheds in the Narragansett Bay region.
+- The *Blackstone Needs Assessment* project, in which NBEP convened Blackstone River Watershed interests to explore local needs, develop the Blackstone River Watershed Needs Assessment Report [@nbep2021a], and establish a local coordinating organization to lead implementation of the report. As of this document’s publication, the Blackstone Watershed Collaborative is an independent nonprofit organization operating as an impact network to promote learning and coordinate action to solve complex watershed issues that no one organization could solve on its own. This work also provided a replicable model for creating the pre-conditions necessary to advance paired ecosystem and community health in other large and complex watersheds in the Narragansett Bay region.
 
--   The *Lower Blackstone Fish Passage Project*, in which NBEP led partners to reinvigorate progress on efforts to establish diadromous fish passage across four dams on the lower Blackstone River in Pawtucket, Rhode Island. In 2022, NBEP transitioned to a funder role and now supports the capacity of lead partners to continue convening, advocacy, and planning work on the largest fish passage project in the Narragansett Bay watershed with over \$500,000 of NBEP’s Infrastructure Investment and Jobs Act funds allocated to date.
+- The *Lower Blackstone Fish Passage Project*, in which NBEP led partners to reinvigorate progress on efforts to establish diadromous fish passage across four dams on the lower Blackstone River in Pawtucket, Rhode Island. In 2022, NBEP transitioned to a funder role and now supports the capacity of lead partners to continue convening, advocacy, and planning work on the largest fish passage project in the Narragansett Bay watershed with over \$500,000 of NBEP’s Infrastructure Investment and Jobs Act funds allocated to date.
 
--   Science Working Groups that convene partners to investigate and respond to ongoing and emerging topics, including:
+- Science Working Groups that convene partners to investigate and respond to ongoing and emerging topics, including:
 
-    -   Salt Marsh Restoration, Assessment, and Monitoring Program (RAMP): Established in 2020 to formalize a decades-long cooperation between multiple federal, state, local, non-profit, and academic agencies to restore, assess, and monitor salt marshes throughout Rhode Island.
+  - Salt Marsh Restoration, Assessment, and Monitoring Program (RAMP): Established in 2020 to formalize a decades-long cooperation between multiple federal, state, local, non-profit, and academic agencies to restore, assess, and monitor salt marshes throughout Rhode Island.
 
-    -   Social Science Working Group: Established in 2020 to advance the integration of current social science into environmental decision-making in the Narragansett Bay region.
+  - Social Science Working Group: Established in 2020 to advance the integration of current social science into environmental decision-making in the Narragansett Bay region.
 
-    -   Fishermen’s Ecological Knowledge Working Group: Established in 2021 to create a collaborative multidisciplinary team to assess how best to integrate fishermen’s observations into existing ecological monitoring frameworks.
+  - Fishermen’s Ecological Knowledge Working Group: Established in 2021 to create a collaborative multidisciplinary team to assess how best to integrate fishermen’s observations into existing ecological monitoring frameworks.
 
-    -   Seaweed Ecology and Assessment Collaborative (SEAC-RI): Established in 2024 to understand the role macroalgae plays in the ecosystem and how it impacts seagrasses, oyster beds, and other habitats throughout the region.
+  - Seaweed Ecology and Assessment Collaborative (SEAC-RI): Established in 2024 to understand the role macroalgae plays in the ecosystem and how it impacts seagrasses, oyster beds, and other habitats throughout the region.
 
-    -   Submerged Aquatic Vegetation Working Group: Established in 2020 and revitalized in 2025 to advance seagrass monitoring and restoration in Rhode Island waters.
+  - Submerged Aquatic Vegetation Working Group: Established in 2020 and revitalized in 2025 to advance seagrass monitoring and restoration in Rhode Island waters.
 
-    -   Coastal Urban Waters Research Collaborative: Established in 2024 to provide cross-state collaboration and coordination to understand ecosystem change in urban coastal waters informing resource management, resilience, and habitat improvement.
+  - Coastal Urban Waters Research Collaborative: Established in 2024 to provide cross-state collaboration and coordination to understand ecosystem change in urban coastal waters informing resource management, resilience, and habitat improvement.
 
 ### Science Synthesis and Communication
 
 NBEP provides scientific data analysis and communication using innovative storytelling and open-source web application tools to investigate complex socioenvironmental topics. NBEP serves as a hub for information-sharing tools such as:
 
--   2017 State of Narragansett Bay and its Watershed Report: This technical report, co-authored by NBEP and partners, describes 24 environmental and socioeconomic condition and stressor indicators that assess Narragansett Bay and its watershed [@nbep2017]. Since publication, NBEP has updated numerous indicators with more recent data, added new focus areas to existing indicators, and expanded indicators to cover the entire Narragansett Bay region to include the Rhode Island Coastal Ponds, Little Narragansett Bay, and their respective watersheds (See [Appendix A](appendix/appendix_a.qmd)).
+- 2017 State of Narragansett Bay and its Watershed Report: This technical report, co-authored by NBEP and partners, describes 24 environmental and socioeconomic condition and stressor indicators that assess Narragansett Bay and its watershed [@nbep2017]. Since publication, NBEP has updated numerous indicators with more recent data, added new focus areas to existing indicators, and expanded indicators to cover the entire Narragansett Bay region to include the Rhode Island Coastal Ponds, Little Narragansett Bay, and their respective watersheds (See [Appendix A](appendix/appendix_a.qmd)).
 
--   A publicly-accessible GIS Data Hub that facilitates data-sharing and hosts interactive maps and StoryMaps to dive into complex topics, including:
+- A publicly-accessible GIS Data Hub that facilitates data-sharing and hosts interactive maps and StoryMaps to dive into complex topics, including:
 
-    -   How Do We Use Our Coasts? StoryMap [@nbep2021f]: NBEP, alongside partners at US EPA, used anonymized cell phone visitation data to assess usage of public coastal access sites.
+  - How Do We Use Our Coasts? StoryMap [@nbep2021f]: NBEP, alongside partners at US EPA, used anonymized cell phone visitation data to assess usage of public coastal access sites.
 
-    -   Hundred Acre Cove Septic Viewer and Stormwater Infrastructure Dashboard [@savethebay2021a]: NBEP, in partnership with Save The Bay, created GIS tools to inform actions to better protect water quality in Hundred Acre Cove in the tidal Barrington River.
+  - Hundred Acre Cove Septic Viewer and Stormwater Infrastructure Dashboard [@savethebay2021a]: NBEP, in partnership with Save The Bay, created GIS tools to inform actions to better protect water quality in Hundred Acre Cove in the tidal Barrington River.
 
-    -   Clean Water and Quahogs StoryMap [@nbep2022]: NBEP created an interactive tool to explain and celebrate the conditional opening of 1,900 acres of the lower Providence River for shellfishing for the first time in 75 years.
+  - Clean Water and Quahogs StoryMap [@nbep2022]: NBEP created an interactive tool to explain and celebrate the conditional opening of 1,900 acres of the lower Providence River for shellfishing for the first time in 75 years.
 
-    -   Into the Woods: Solar in the Forest StoryMap [@nbep2025solar]: NBEP created a tool to visualize the number and location of ground-mounted solar projects in the Narragansett Bay region and assess how much undeveloped land has been lost to solar development across the region and at subwatershed scales.
+  - Into the Woods: Solar in the Forest StoryMap [@nbep2025solar]: NBEP created a tool to visualize the number and location of ground-mounted solar projects in the Narragansett Bay region and assess how much undeveloped land has been lost to solar development across the region and at subwatershed scales.
 
--   Open-source data visualization tools:
+- Open-source data visualization tools:
 
-    -   WQDashboard (2026): NBEP built a web tool using the Shiny application for R to enable local watershed groups to display water quality data on their websites. As of 2026, the tool has been adopted by the Blackstone River Coalition and the Salt Ponds Coalition.
+  - WQDashboard (2026): NBEP built a web tool using the Shiny application for R to enable local watershed groups to display water quality data on their websites. As of 2026, the tool has been adopted by the Blackstone River Coalition and the Salt Ponds Coalition.
 
-    -   MarshMap (2025): At the request of the Salt Marsh RAMP Working Group, NBEP built a tool that displays information about salt marsh restoration and monitoring projects in Rhode Island.
+  - MarshMap (2025): At the request of the Salt Marsh RAMP Working Group, NBEP built a tool that displays information about salt marsh restoration and monitoring projects in Rhode Island.
 
 ### Project Funding
 
@@ -174,14 +175,14 @@ NBEP provides watershed project funding that helps build a pipeline of future pr
 
 Since 2019, NBEP has granted over \$5 million to priority restoration, research, and community engagement projects (@fig-funding-map), including:
 
--   Green Infrastructure Grants (2021, 2022): NBEP awarded \$953,988 in §320 funds for stormwater planning projects that align natural and engineering processes to improve water quality and reduce flooding while offering a range of co-benefits, including resilience to increasing rainfall intensity, wildlife habitat, public health, and other socioeconomic and community enhancements.
+- Green Infrastructure Grants (2021, 2022): NBEP awarded \$953,988 in §320 funds for stormwater planning projects that align natural and engineering processes to improve water quality and reduce flooding while offering a range of co-benefits, including resilience to increasing rainfall intensity, wildlife habitat, public health, and other socioeconomic and community enhancements.
 
--   Capacity-Building Grants (2022, 2023): NBEP awarded over \$1 million in §320 and Infrastructure Investment and Jobs Act funds to support staff capacity within seven partner organizations. To date, recipients have more than doubled the amount awarded to them by NBEP in additional grant leverage. The early results of this grant program demonstrate the power of supporting people and organizations that already have relationships and agency to push projects forward.
+- Capacity-Building Grants (2022, 2023): NBEP awarded over \$1 million in §320 and Infrastructure Investment and Jobs Act funds to support staff capacity within seven partner organizations. To date, recipients have more than doubled the amount awarded to them by NBEP in additional grant leverage. The early results of this grant program demonstrate the power of supporting people and organizations that already have relationships and agency to push projects forward.
 
--   Habitat Restoration and Public Access Grants (2023): NBEP awarded \$748,822 in Infrastructure Investment and Jobs Act funds for seven planning projects to improve watershed habitats and public access to those habitats. Project benefits include improving marsh resilience and creating more waterfront public recreational access points while restoring coastal habitat and improving flood resilience. Grants help fund the critical early pre-construction phases of project planning and design.
+- Habitat Restoration and Public Access Grants (2023): NBEP awarded \$748,822 in Infrastructure Investment and Jobs Act funds for seven planning projects to improve watershed habitats and public access to those habitats. Project benefits include improving marsh resilience and creating more waterfront public recreational access points while restoring coastal habitat and improving flood resilience. Grants help fund the critical early pre-construction phases of project planning and design.
 
--   Public Outreach and Education Grants (2021–2025): NBEP awarded \$167,086 in §320 funds for eleven outreach and education projects seeking to meaningfully involve watershed residents in restoration. From school programs, to work-force development, to volunteer programs and boater outreach, these grants help partners directly educate and engage the public on key watershed issues.
+- Public Outreach and Education Grants (2021–2025): NBEP awarded \$167,086 in §320 funds for eleven outreach and education projects seeking to meaningfully involve watershed residents in restoration. From school programs, to work-force development, to volunteer programs and boater outreach, these grants help partners directly educate and engage the public on key watershed issues.
 
--   Aquatic Habitat Connectivity Grants (2022, 2024, 2025): NBEP awarded over \$2.25 million in Infrastructure Investment and Jobs Act funds for capacity-building and planning projects that seek to remove barriers to aquatic organism passage, including dam removals, culvert upgrades, and fish passage structures. These projects help support important fisheries and better protect communities from flooding.
+- Aquatic Habitat Connectivity Grants (2022, 2024, 2025): NBEP awarded over \$2.25 million in Infrastructure Investment and Jobs Act funds for capacity-building and planning projects that seek to remove barriers to aquatic organism passage, including dam removals, culvert upgrades, and fish passage structures. These projects help support important fisheries and better protect communities from flooding.
 
-![Projects funded by NBEP, 2012 - 2024](images/map_funded_projects.png){#fig-funding-map fig-alt="A map of projects funded by NBEP from 2012 to 2024. Categories include Capacity-Building, Education, Implementation, Monitoring, Outreach, Planning, Research, and Restoration. Capacity-building is the most common category."}
+![Projects funded by NBEP, 2012 - 2026](images/map_funded_projects.png){#fig-funding-map fig-alt="A map of projects funded by NBEP from 2012 to 2026. Categories include Capacity-Building, Education, Implementation, Internships, Monitoring, Outreach, Planning, Research, and Restoration. Capacity-building is the most common category." width="50%"}

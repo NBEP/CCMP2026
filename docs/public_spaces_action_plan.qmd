@@ -1,12 +1,12 @@
 ---
 title: "Public Spaces Accessible to All Action Plan"
+lightbox: true
 ---
 
-+---------------------+--------------------------------------------------------------------------+
-| **Vision**          | All communities can enjoy their right to safe, quality access to nature. |
-+---------------------+--------------------------------------------------------------------------+
-| **Goal**            | Ensure all communities realize long-term benefits of healthy watersheds. |
-+---------------------+--------------------------------------------------------------------------+
+|  |  |
+|----|----|
+| **Vision** | All communities can enjoy their right to safe, quality access to nature. |
+| **Goal** | Ensure all communities realize long-term benefits of healthy watersheds. |
 
 ## Priority Opportunities and Challenges
 
@@ -22,7 +22,7 @@ Over the last decade, public support for financing environmental improvement rem
 
 The identity of the Narragansett Bay region is shaped by its thousands of miles of rivers and streams and hundreds of miles of salty coastline where hundreds of coastal boat launches, docks, marinas, beaches, rights-of-way, overlooks, and fishing points provide public access [@nbep2021f]. The region also offers an extensive mosaic of forests, parks, preserves, trails, campgrounds, and bikeways. Over 200,000 acres are protected as federal and state parks, wildlife management/conservation areas, and privately protected preserves all open to the public. Thousands of municipal parks, neighborhood pocket parks and playgrounds, ball fields, and urban green spaces add to public outdoor recreational opportunities. Yet, there remain opportunities to close gaps in regional accessibility to high quality experiences [@twichell2022] (Action: [Public Spaces-1.1](public_spaces/action_1_1.qmd)).
 
-![Waterway rights of way in the Narragansett Bay region with waterway designated uses.](public_spaces/images/map_row.png){#fig-public-spaces-row fig-alt="Map of impaired water and public rights of way in the Narragansett Bay region."}
+![Waterway rights of way in the Narragansett Bay region with waterway designated uses.](public_spaces/images/map_row.png){#fig-public-spaces-row fig-alt="Map of impaired water and public rights of way in the Narragansett Bay region." width="50%"}
 
 New access points should be strategically located to reduce disparities in travel time, transportation, parking availability, safety, and mobility (@fig-public-spaces-row) (Action: [Public Spaces-1.1](public_spaces/action_1_1.qmd)). Resilience to storms, responsiveness to carrying capacity, and funding models for long-term maintenance also need to be prioritized in plans and projects to improve access points. Further clarifying the public’s legal rights to access points and ensuring those rights are understood and protected will also help ensure fair access (Action: [Public Spaces-1.2](public_spaces/action_1_2.qmd)).
 
@@ -49,6 +49,8 @@ Higher sea levels, warmer water temperatures, and more intense precipitation and
 This Public Spaces Accessible to All Action Plan focuses attention on multiple fronts: protecting legal access rights, maintaining long-term funding streams for site management, ensuring quality opportunities, and alerting the public about potential exposure to environmental health risks in recreational waters, as well as their role in curbing the environmental pollutants that can exacerbate those risks. This ensures all communities realize the benefits of healthy watersheds, while protecting the environmental integrity of public lands and waters.
 
 +----------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                            |                                                                                                                                                                           |
++============================================================================+===========================================================================================================================================================================+
 | **Objectives**                                                             | **Actions**                                                                                                                                                               |
 +----------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Public Spaces-1. Increase managed public access to nature.                 | *New Public Access*: Assess, prioritize, and support plans and projects to expand public access to waterways, natural areas, and urban green spaces.                      |
