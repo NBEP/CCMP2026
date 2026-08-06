@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -60,14 +63,17 @@ div.csl-indent {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-50db7f3496b96cf61c848824d92787f9.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-34e29009f0e9e393ee3b28b120f4a08a.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-50db7f3496b96cf61c848824d92787f9.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-e5bcdb3a787ab268c756645007037576.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-7bedbd96ab1891dc478082ef8f0195f3.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-e5bcdb3a787ab268c756645007037576.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6dcfa2a1379262f67a8cc2a4c5719a1a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-6dcfa2a1379262f67a8cc2a4c5719a1a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-6dcfa2a1379262f67a8cc2a4c5719a1a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3734387a59be2879d6761503e47d3be8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-3734387a59be2879d6761503e47d3be8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3734387a59be2879d6761503e47d3be8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -504,7 +510,7 @@ div.csl-indent {
 <div id="fig-habitat-coldwater" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Map of coldwater streams in the Narragansett Bay region. Coldwater streams are in purple, all other streams are in blue.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-habitat-coldwater-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="habitat/images/map_coldwater.png" class="img-fluid figure-img" alt="Map of coldwater streams in the Narragansett Bay region. Coldwater streams are in purple, all other streams are in blue.">
+<a href="habitat/images/map_coldwater.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: Coldwater streams in the Narragansett Bay region."><img src="habitat/images/map_coldwater.png" class="img-fluid figure-img" style="width:50.0%" alt="Map of coldwater streams in the Narragansett Bay region. Coldwater streams are in purple, all other streams are in blue."></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-habitat-coldwater-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;1: Coldwater streams in the Narragansett Bay region.
@@ -538,7 +544,7 @@ Note&nbsp;1: Pawcatuck River Fish Passage Projects
 <div id="fig-habitat-solar" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Map of protected open space and solar arrays in the Narragnasett Bay region. Most of the solar arrays are less than 25 acres, but three of the solar arrays are larger than 100 acres.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-habitat-solar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="habitat/images/map_solar.png" class="img-fluid figure-img" alt="Map of protected open space and solar arrays in the Narragnasett Bay region. Most of the solar arrays are less than 25 acres, but three of the solar arrays are larger than 100 acres.">
+<a href="habitat/images/map_solar.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: Protected open space and solar arrays in the Narragansett Bay region (2024)."><img src="habitat/images/map_solar.png" class="img-fluid figure-img" style="width:50.0%" alt="Map of protected open space and solar arrays in the Narragnasett Bay region. Most of the solar arrays are less than 25 acres, but three of the solar arrays are larger than 100 acres."></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-habitat-solar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;2: Protected open space and solar arrays in the Narragansett Bay region (2024).
@@ -548,7 +554,7 @@ Figure&nbsp;2: Protected open space and solar arrays in the Narragansett Bay reg
 <div id="fig-habitat-landuse" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Three charts showing land use in Narragansett Bay, Little Narragansett Bay, and the Coastal Salt Ponds respectively. Narragansett Bay is 38% forest, 36% developed, 15% Wetlands, and 4% agriculture. Little Narragansett Bay is 57% forest, 18% wetlands, 13% Developed, adn 5% agriculture. The coastal salt ponds are 37% forest, 33% developed, 16% wetlands, and 4% agriculture.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-habitat-landuse-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="habitat/images/chart_land_use.png" class="img-fluid figure-img" alt="Three charts showing land use in Narragansett Bay, Little Narragansett Bay, and the Coastal Salt Ponds respectively. Narragansett Bay is 38% forest, 36% developed, 15% Wetlands, and 4% agriculture. Little Narragansett Bay is 57% forest, 18% wetlands, 13% Developed, adn 5% agriculture. The coastal salt ponds are 37% forest, 33% developed, 16% wetlands, and 4% agriculture.">
+<a href="habitat/images/chart_land_use.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: Land use (2021) in Narragansett Bay region watersheds."><img src="habitat/images/chart_land_use.png" class="img-fluid figure-img" alt="Three charts showing land use in Narragansett Bay, Little Narragansett Bay, and the Coastal Salt Ponds respectively. Narragansett Bay is 38% forest, 36% developed, 15% Wetlands, and 4% agriculture. Little Narragansett Bay is 57% forest, 18% wetlands, 13% Developed, adn 5% agriculture. The coastal salt ponds are 37% forest, 33% developed, 16% wetlands, and 4% agriculture."></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-habitat-landuse-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3: Land use (2021) in Narragansett Bay region watersheds.
@@ -1052,6 +1058,38 @@ US Fish and Wildlife Service. 2011. <em>Net Worth: The Economic Value of Fisheri
   </div>
 </nav>
 </div> <!-- /content -->
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

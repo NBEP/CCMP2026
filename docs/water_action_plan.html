@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -60,14 +63,17 @@ div.csl-indent {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-50db7f3496b96cf61c848824d92787f9.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-34e29009f0e9e393ee3b28b120f4a08a.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-50db7f3496b96cf61c848824d92787f9.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-e5bcdb3a787ab268c756645007037576.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-7bedbd96ab1891dc478082ef8f0195f3.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-e5bcdb3a787ab268c756645007037576.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6dcfa2a1379262f67a8cc2a4c5719a1a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-6dcfa2a1379262f67a8cc2a4c5719a1a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-6dcfa2a1379262f67a8cc2a4c5719a1a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3734387a59be2879d6761503e47d3be8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-3734387a59be2879d6761503e47d3be8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3734387a59be2879d6761503e47d3be8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -454,8 +460,8 @@ div.csl-indent {
 
 <table class="caption-top table">
 <colgroup>
-<col style="width: 6%">
-<col style="width: 93%">
+<col style="width: 50%">
+<col style="width: 50%">
 </colgroup>
 <tbody>
 <tr class="odd">
@@ -474,7 +480,7 @@ div.csl-indent {
 <div id="fig-water-hypoxia" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Graph. X-axis shows years, from 2004 to 2020. Y-axis has three variables at different scales: chlorophyll index (ug/L day), bay-wide total nitrogen input (10^6 pounds/year), and hypoxia index (mg/L day). Graph shows interannual swings due to changes in rain/river flow, but an overall trend of decreased nitrogen input, chlorophyll, and hypoxia. Notes: Bay-wide nitrogen input is calculated from wastewater treatment facilities and river sources that discharge in Narragansett Bay. The units for the indices describe the extent and duration of the chlorophyll or hypoxia relative to a threshold. Chlorophyll Index is relative to 9.4 ug/L. Hypoxia Inex is relative to 2.9 mg/L.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-water-hypoxia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="water/images/graph_hypoxia_trends.png" class="img-fluid figure-img" alt="Graph. X-axis shows years, from 2004 to 2020. Y-axis has three variables at different scales: chlorophyll index (ug/L day), bay-wide total nitrogen input (10^6 pounds/year), and hypoxia index (mg/L day). Graph shows interannual swings due to changes in rain/river flow, but an overall trend of decreased nitrogen input, chlorophyll, and hypoxia. Notes: Bay-wide nitrogen input is calculated from wastewater treatment facilities and river sources that discharge in Narragansett Bay. The units for the indices describe the extent and duration of the chlorophyll or hypoxia relative to a threshold. Chlorophyll Index is relative to 9.4 ug/L. Hypoxia Inex is relative to 2.9 mg/L.">
+<a href="water/images/graph_hypoxia_trends.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: Nitrogen, chlorophyll, and hypoxia trends in Narragansett Bay, 2004-2019."><img src="water/images/graph_hypoxia_trends.png" class="img-fluid figure-img" alt="Graph. X-axis shows years, from 2004 to 2020. Y-axis has three variables at different scales: chlorophyll index (ug/L day), bay-wide total nitrogen input (10^6 pounds/year), and hypoxia index (mg/L day). Graph shows interannual swings due to changes in rain/river flow, but an overall trend of decreased nitrogen input, chlorophyll, and hypoxia. Notes: Bay-wide nitrogen input is calculated from wastewater treatment facilities and river sources that discharge in Narragansett Bay. The units for the indices describe the extent and duration of the chlorophyll or hypoxia relative to a threshold. Chlorophyll Index is relative to 9.4 ug/L. Hypoxia Inex is relative to 2.9 mg/L."></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-water-hypoxia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;1: Nitrogen, chlorophyll, and hypoxia trends in Narragansett Bay, 2004-2019.
@@ -486,7 +492,7 @@ Figure&nbsp;1: Nitrogen, chlorophyll, and hypoxia trends in Narragansett Bay, 20
 <div id="fig-water-shellfish" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Side by side maps of shellfish harvesting restrictions in 2000 and 2021. There are three categories: blue is approved, orange is conditionally approved, and red is prohibited. The upper bay has a larger portion of prohibited and conditionally approved areas than the lower bay. An inset on each map shows the Providence River. A large portion of the Providence River that was conditionally open in 2000 is open in 2021. Additionally, some of the area that was prohibited is now conditionally approved.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-water-shellfish-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="water/images/map_shellfish.png" class="img-fluid figure-img" alt="Side by side maps of shellfish harvesting restrictions in 2000 and 2021. There are three categories: blue is approved, orange is conditionally approved, and red is prohibited. The upper bay has a larger portion of prohibited and conditionally approved areas than the lower bay. An inset on each map shows the Providence River. A large portion of the Providence River that was conditionally open in 2000 is open in 2021. Additionally, some of the area that was prohibited is now conditionally approved.">
+<a href="water/images/map_shellfish.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: Changes in shellfishing areas in the Narragansett Bay region, 2000-2021. Inset maps show the increase in open and conditionally open areas in the Lower Providence River."><img src="water/images/map_shellfish.png" class="img-fluid figure-img" style="width:50.0%" alt="Side by side maps of shellfish harvesting restrictions in 2000 and 2021. There are three categories: blue is approved, orange is conditionally approved, and red is prohibited. The upper bay has a larger portion of prohibited and conditionally approved areas than the lower bay. An inset on each map shows the Providence River. A large portion of the Providence River that was conditionally open in 2000 is open in 2021. Additionally, some of the area that was prohibited is now conditionally approved."></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-water-shellfish-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;2: Changes in shellfishing areas in the Narragansett Bay region, 2000-2021. Inset maps show the increase in open and conditionally open areas in the Lower Providence River.
@@ -509,7 +515,7 @@ Note&nbsp;1: Water Quality Improvement Highlight: Restored Waters RI
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="water/images/providence_tunnel.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Construction workers standing in the massive underground stormwater tunnel under Providence."></p>
+<p><a href="water/images/providence_tunnel.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="water/images/providence_tunnel.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Construction workers standing in the massive underground stormwater tunnel under Providence."></a></p>
 </figure>
 </div>
 <p>In 2001, the Narragansett Bay Commission (NBC) started construction on a massive infrastructure project, Restored Waters RI, to build underground tunnels to capture and store stormwater and prevent combined sewer overflows during heavy rainfall. The project also includes green infrastructure, such as rain gardens, that capture stormwater at the surface, and advanced wastewater treatment upgrades, like UV disinfection. The first two phases of the project, a three-mile tunnel under the City of Providence and a network of ancillary pipes, were completed in 2008 and 2015. Together, the Phase One and Two tunnel and pipes capture more than 50% of the combined sewage flows that would have otherwise drained into the Providence River. The third and final stage of the project is a 2.2-mile-long storage tunnel through Pawtucket, Central Falls, and East Providence. Drilling for the tunnel was completed in 2024, and work continues to connect piping, pump stations, and shafts. When complete, the tunnel will store and transport storm-related combined sewer and storm water overflow to Bucklin Point Wastewater Treatment Facility for full treatment before being discharged to Narragansett Bay. NBC predicts that when Phase III is complete, there will be a 93% decrease in storm-related discharge to the Seekonk River.</p>
@@ -522,7 +528,7 @@ Note&nbsp;1: Water Quality Improvement Highlight: Restored Waters RI
 <div id="fig-water-impervious" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Map of the Narragansett Bay region showing impervious cover in dark orange and roads in red. Impervious cover is most dense in urban areas such as Providence, Worcester, Fall River, and Westerly.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-water-impervious-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="water/images/map_impervious.png" class="img-fluid figure-img" alt="Map of the Narragansett Bay region showing impervious cover in dark orange and roads in red. Impervious cover is most dense in urban areas such as Providence, Worcester, Fall River, and Westerly.">
+<a href="water/images/map_impervious.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figure&nbsp;3: Impervious cover in the Narragansett Bay region (NLCD 2024)."><img src="water/images/map_impervious.png" class="img-fluid figure-img" style="width:50.0%" alt="Map of the Narragansett Bay region showing impervious cover in dark orange and roads in red. Impervious cover is most dense in urban areas such as Providence, Worcester, Fall River, and Westerly."></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-water-impervious-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3: Impervious cover in the Narragansett Bay region (NLCD 2024).
@@ -548,7 +554,7 @@ Figure&nbsp;3: Impervious cover in the Narragansett Bay region (NLCD 2024).
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="water/images/beach.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Beach"></p>
+<p><a href="water/images/beach.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5"><img src="water/images/beach.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Beach"></a></p>
 </figure>
 </div>
 <p>Beaches at Sabin Point and Crescent Park in East Providence, RI have been closed to swimming for decades due to high levels of pathogens that come from stormwater runoff and discharges from wastewater treatment facilities. With improved water quality in the upper reaches of Narragansett Bay, increased beach monitoring, and projects to reduce localized stormwater pollution, both beaches are on a path to welcoming swimmers once again. Crescent Park, which has a target open date of May 2026, will be the first swimmable beach in the Providence area in many decades.</p>
@@ -571,7 +577,7 @@ Figure&nbsp;3: Impervious cover in the Narragansett Bay region (NLCD 2024).
 <div id="fig-water-precipitation" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Two line graphs. Left graph y-axis is Precipitation, unit inches/DJF season, range 6 to 16. Right graph y-axis is Snowfall, unit equivalent inches/DJF season, range 0 to 5. Graphs have same x-axis, Year, range 1940 to 2020. Precipitation graph and snowfall graph both show annual variation, but while precipitation graph shows no overall trend, the snowfall graph shows an overall declining trend.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-water-precipitation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="water/images/graph_precipitation.png" class="img-fluid figure-img" alt="Two line graphs. Left graph y-axis is Precipitation, unit inches/DJF season, range 6 to 16. Right graph y-axis is Snowfall, unit equivalent inches/DJF season, range 0 to 5. Graphs have same x-axis, Year, range 1940 to 2020. Precipitation graph and snowfall graph both show annual variation, but while precipitation graph shows no overall trend, the snowfall graph shows an overall declining trend.">
+<a href="water/images/graph_precipitation.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figure&nbsp;4: Historic precipitation as rainfall and snowfall, 1950–2020 [@nbep2024b]."><img src="water/images/graph_precipitation.png" class="img-fluid figure-img" alt="Two line graphs. Left graph y-axis is Precipitation, unit inches/DJF season, range 6 to 16. Right graph y-axis is Snowfall, unit equivalent inches/DJF season, range 0 to 5. Graphs have same x-axis, Year, range 1940 to 2020. Precipitation graph and snowfall graph both show annual variation, but while precipitation graph shows no overall trend, the snowfall graph shows an overall declining trend."></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-water-precipitation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;4: Historic precipitation as rainfall and snowfall, 1950–2020 <span class="citation" data-cites="nbep2024b">(<a href="#ref-nbep2024b" role="doc-biblioref">Narragansett Bay Estuary Program 2024</a>)</span>.
@@ -581,7 +587,7 @@ Figure&nbsp;4: Historic precipitation as rainfall and snowfall, 1950–2020 <spa
 <div id="fig-water-flooding" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Scatter graph. Title Providence, Rhode Island 1940s versus 2010s. Y-axis Expected Days with Coastal Flooding, range 0 to 10. X-axis Year, range 1940 to 2020. Trend line on scatter plot shows steady increase from +/- 1.4 days per year in the 1940s to +/- 8.4 days per year in the 2020s.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-water-flooding-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="water/images/graph_nuisance_flooding.png" class="img-fluid figure-img" alt="Scatter graph. Title Providence, Rhode Island 1940s versus 2010s. Y-axis Expected Days with Coastal Flooding, range 0 to 10. X-axis Year, range 1940 to 2020. Trend line on scatter plot shows steady increase from +/- 1.4 days per year in the 1940s to +/- 8.4 days per year in the 2020s.">
+<a href="water/images/graph_nuisance_flooding.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Figure&nbsp;5: Nuisance (high tide) flooding in Providence, RI, 1940–2020. Courtesy of Curtis Bohlen, Casco Bay Estuary Partnership."><img src="water/images/graph_nuisance_flooding.png" class="img-fluid figure-img" alt="Scatter graph. Title Providence, Rhode Island 1940s versus 2010s. Y-axis Expected Days with Coastal Flooding, range 0 to 10. X-axis Year, range 1940 to 2020. Trend line on scatter plot shows steady increase from +/- 1.4 days per year in the 1940s to +/- 8.4 days per year in the 2020s."></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-water-flooding-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;5: Nuisance (high tide) flooding in Providence, RI, 1940–2020. Courtesy of Curtis Bohlen, Casco Bay Estuary Partnership.
@@ -1085,6 +1091,38 @@ Thibodeau, Patricia S., Gavino Puggioni, Jacob Strock, David G. Borkman, and Tat
   </div>
 </nav>
 </div> <!-- /content -->
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

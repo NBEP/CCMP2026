@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -60,14 +63,17 @@ div.csl-indent {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-50db7f3496b96cf61c848824d92787f9.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-34e29009f0e9e393ee3b28b120f4a08a.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-50db7f3496b96cf61c848824d92787f9.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-e5bcdb3a787ab268c756645007037576.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-7bedbd96ab1891dc478082ef8f0195f3.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-e5bcdb3a787ab268c756645007037576.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6dcfa2a1379262f67a8cc2a4c5719a1a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-6dcfa2a1379262f67a8cc2a4c5719a1a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-6dcfa2a1379262f67a8cc2a4c5719a1a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3734387a59be2879d6761503e47d3be8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-3734387a59be2879d6761503e47d3be8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-3734387a59be2879d6761503e47d3be8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -470,13 +476,8 @@ div.csl-indent {
 Table&nbsp;1: NBEP Standing Committee Members (as of December 2025)
 </figcaption>
 <div aria-describedby="tbl-committee-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div id="tbl-ec" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-subfloat-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-tbl" id="tbl-ec-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-(a) Executive Committee
-</figcaption>
-<div aria-describedby="tbl-ec-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Executive Committee</caption>
 <colgroup>
 <col style="width: 100%">
 </colgroup>
@@ -507,16 +508,8 @@ Table&nbsp;1: NBEP Standing Committee Members (as of December 2025)
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
-<div id="tbl-sc" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-subfloat-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-tbl" id="tbl-sc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-(b) Steering Committee (*Executive Committee Member)
-</figcaption>
-<div aria-describedby="tbl-sc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Steering Committee (*Executive Committee Member)</caption>
 <colgroup>
 <col style="width: 100%">
 </colgroup>
@@ -613,16 +606,8 @@ Table&nbsp;1: NBEP Standing Committee Members (as of December 2025)
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
-<div id="tbl-sac" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-subfloat-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-tbl" id="tbl-sac-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-(c) Science Advisory Committee
-</figcaption>
-<div aria-describedby="tbl-sac-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Science Advisory Committee</caption>
 <colgroup>
 <col style="width: 100%">
 </colgroup>
@@ -695,9 +680,6 @@ Table&nbsp;1: NBEP Standing Committee Members (as of December 2025)
 </div>
 </figure>
 </div>
-</div>
-</figure>
-</div>
 </section>
 <section id="nbeps-evolution" class="level2">
 <h2 class="anchored" data-anchor-id="nbeps-evolution">NBEP’s Evolution</h2>
@@ -706,10 +688,10 @@ Table&nbsp;1: NBEP Standing Committee Members (as of December 2025)
 <section id="nbeps-services" class="level2">
 <h2 class="anchored" data-anchor-id="nbeps-services">NBEP’s Services</h2>
 <p>Guided by science and the shared will of the partnership, NBEP pursues lasting solutions to the region’s interrelated environmental challenges of urbanization, pollution, and a shifting baseline of environmental conditions to improve wildlife habitat and water quality. NBEP catalyzes collective action across geopolitical boundaries by providing collaborative planning services, science synthesis and communication tools, and project funding (<a href="#fig-services" class="quarto-xref">Figure&nbsp;1</a>).</p>
-<div id="fig-services" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Venn diagram with three circles. Circle one: Collaborative planning. Consensus-building, watershed planning, diplomacy. Circle two: Science communication. Science updates, mapping tools, storytelling, workshops. Circle three: Funding. Grants for pre-construcation work.">
+<div id="fig-services" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Collaborative planning: consensus building, watershed planning, diplomacy. Science communication: science updates, mapping tools, storytelling, workshops. Funding: grants for pre-construcation work.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-services-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/nbep_services.png" class="img-fluid figure-img" alt="Venn diagram with three circles. Circle one: Collaborative planning. Consensus-building, watershed planning, diplomacy. Circle two: Science communication. Science updates, mapping tools, storytelling, workshops. Circle three: Funding. Grants for pre-construcation work.">
+<a href="images/nbep_services.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: NBEP Services"><img src="images/nbep_services.png" class="img-fluid figure-img" alt="Collaborative planning: consensus building, watershed planning, diplomacy. Science communication: science updates, mapping tools, storytelling, workshops. Funding: grants for pre-construcation work."></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-services-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;1: NBEP Services
@@ -768,7 +750,7 @@ Figure&nbsp;1: NBEP Services
 <div id="fig-project-development" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Project development process. Arrow with nine steps. Labels above arrow: 1 is education, 2 through 5 is selection, 6 through 8 is design and planning, and 9 is implementation. Arrow steps: 1 engagement, 2 problem identifcation, 3 solution development, 4 partner committment, 5 grant writing and management, 6 study and assessment, 7 conceptual design, 8 final design and permitting, 9 construciton. Step 1 and 5, engagement and grant writing, can take place across all steps of project development.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-project-development-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/project_development_process.png" class="img-fluid figure-img" alt="Project development process. Arrow with nine steps. Labels above arrow: 1 is education, 2 through 5 is selection, 6 through 8 is design and planning, and 9 is implementation. Arrow steps: 1 engagement, 2 problem identifcation, 3 solution development, 4 partner committment, 5 grant writing and management, 6 study and assessment, 7 conceptual design, 8 final design and permitting, 9 construciton. Step 1 and 5, engagement and grant writing, can take place across all steps of project development.">
+<a href="images/project_development_process.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: NBEP Project Development Process"><img src="images/project_development_process.png" class="img-fluid figure-img" alt="Project development process. Arrow with nine steps. Labels above arrow: 1 is education, 2 through 5 is selection, 6 through 8 is design and planning, and 9 is implementation. Arrow steps: 1 engagement, 2 problem identifcation, 3 solution development, 4 partner committment, 5 grant writing and management, 6 study and assessment, 7 conceptual design, 8 final design and permitting, 9 construciton. Step 1 and 5, engagement and grant writing, can take place across all steps of project development."></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-project-development-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;2: NBEP Project Development Process
@@ -783,13 +765,13 @@ Figure&nbsp;2: NBEP Project Development Process
 <li><p>Public Outreach and Education Grants (2021–2025): NBEP awarded $167,086 in §320 funds for eleven outreach and education projects seeking to meaningfully involve watershed residents in restoration. From school programs, to work-force development, to volunteer programs and boater outreach, these grants help partners directly educate and engage the public on key watershed issues.</p></li>
 <li><p>Aquatic Habitat Connectivity Grants (2022, 2024, 2025): NBEP awarded over $2.25 million in Infrastructure Investment and Jobs Act funds for capacity-building and planning projects that seek to remove barriers to aquatic organism passage, including dam removals, culvert upgrades, and fish passage structures. These projects help support important fisheries and better protect communities from flooding.</p></li>
 </ul>
-<div id="fig-funding-map" class="quarto-float quarto-figure quarto-figure-center anchored" alt="A map of projects funded by NBEP from 2012 to 2024. Categories include Capacity-Building, Education, Implementation, Monitoring, Outreach, Planning, Research, and Restoration. Capacity-building is the most common category.">
+<div id="fig-funding-map" class="quarto-float quarto-figure quarto-figure-center anchored" alt="A map of projects funded by NBEP from 2012 to 2026. Categories include Capacity-Building, Education, Implementation, Internships, Monitoring, Outreach, Planning, Research, and Restoration. Capacity-building is the most common category.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-funding-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/map_funded_projects.png" class="img-fluid figure-img" alt="A map of projects funded by NBEP from 2012 to 2024. Categories include Capacity-Building, Education, Implementation, Monitoring, Outreach, Planning, Research, and Restoration. Capacity-building is the most common category.">
+<a href="images/map_funded_projects.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: Projects funded by NBEP, 2012 - 2026"><img src="images/map_funded_projects.png" class="img-fluid figure-img" style="width:50.0%" alt="A map of projects funded by NBEP from 2012 to 2026. Categories include Capacity-Building, Education, Implementation, Internships, Monitoring, Outreach, Planning, Research, and Restoration. Capacity-building is the most common category."></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-funding-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;3: Projects funded by NBEP, 2012 - 2024
+Figure&nbsp;3: Projects funded by NBEP, 2012 - 2026
 </figcaption>
 </figure>
 </div>
@@ -1239,6 +1221,38 @@ Save The Bay. 2021. <em>A <span>Comprehensive Plan</span> to <span>Restore Water
   </div>
 </nav>
 </div> <!-- /content -->
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 
