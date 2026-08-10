@@ -2,11 +2,10 @@
 title: "People Ready to Act Action Plan"
 ---
 
-+-------------+--------------------------------------------------------------------------------+
-| **Vision**  | Informed and engaged partners are empowered to implement the CCMP.             |
-+-------------+--------------------------------------------------------------------------------+
-| **Goal**    | Provide foundational knowledge, capacity, and drivers for CCMP implementation. |
-+-------------+--------------------------------------------------------------------------------+
+|  |  |
+|----|----|
+| **Vision** | Informed and engaged partners are empowered to implement the CCMP. |
+| **Goal** | Provide foundational knowledge, capacity, and drivers for CCMP implementation. |
 
 ## Priority Opportunities and Challenges
 
@@ -51,7 +50,7 @@ Once the status and trends of key environmental and socioeconomic indicators are
 ::: {.callout-note collapse="false"}
 #### Governance Highlight: Massachusetts Division of Ecological Restoration Expansion
 
-![](people/images/ma_der_logo.png){fig-alt="Commonwealth of Massachusetts Division of Ecological Restoration. Invested in Nature and Community." fig-align="center"}
+![](people/images/ma_der_logo.png){fig-alt="Commonwealth of Massachusetts Division of Ecological Restoration. Invested in Nature and Community." fig-align="center" width="300"}
 
 The Massachusetts Division of Ecological Restoration (MA DER) was established in 2009 as part of the Massachusetts Department of Fish and Game under the Executive Office of Energy and Environmental Affairs to bring attention, momentum, and capacity to river and wetland restoration. Since then, MA DER and partners have completed more than 160 restoration projects, with over 80 active projects currently underway. Today, MA DER operates three branches (Capacity Building, Habitat Restoration, and Technical Services) and multiple funding programs that support local organizations and project development to improve habitat, reduce flooding, and improve water quality and public safety.
 :::

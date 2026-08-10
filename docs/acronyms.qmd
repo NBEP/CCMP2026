@@ -3,7 +3,7 @@ title: "Acronyms"
 ---
 
 |  |  |
-|---------------|---------------------------------------------------------|
+|----|----|
 | ADA | Americans with Disabilities Act |
 | BMP | Best Management Practice |
 | BORIIS2 | Biota of Rhode Island Information System 2 |

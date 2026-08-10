@@ -24,43 +24,43 @@ NBEP will continue to convene and coordinate partners across state and instituti
 
 ## Potential Projects
 
--   Synthesize past and ongoing regional seagrass restoration efforts including methodologies used, success of restoration efforts, locations, etc. This synthesis should assess if these techniques could be more successful with current, improved water quality.
+- Synthesize past and ongoing regional seagrass restoration efforts including methodologies used, success of restoration efforts, locations, etc. This synthesis should assess if these techniques could be more successful with current, improved water quality.
 
--   Update seagrass site suitability models or indices [@detenbeck2015]. Ensure such models include environmental variables of interest including water quality, sediment type and quality. Focus should be given to shallow water habitats to ensure data coverage is of sufficient resolution for a model.
+- Update seagrass site suitability models or indices [@detenbeck2015]. Ensure such models include environmental variables of interest including water quality, sediment type and quality. Focus should be given to shallow water habitats to ensure data coverage is of sufficient resolution for a model.
 
--   Update monitoring protocols to modernize approaches to tiered seagrass monitoring, include widgeon grass, and develop sentinel seagrass monitoring sites. Sentinel sites should focus on how habitats respond to stress, establishing baselines for restoration, and include an area currently covered with widgeon grass to assess any potential transition from widgeon grass to eelgrass.
+- Update monitoring protocols to modernize approaches to tiered seagrass monitoring, include widgeon grass, and develop sentinel seagrass monitoring sites. Sentinel sites should focus on how habitats respond to stress, establishing baselines for restoration, and include an area currently covered with widgeon grass to assess any potential transition from widgeon grass to eelgrass.
 
--   Establish long-term goals for benthic habitat monitoring, including the use of sediment profile imaging, sled-cameras, gliders, and autonomous underwater vehicles.
+- Establish long-term goals for benthic habitat monitoring, including the use of sediment profile imaging, sled-cameras, gliders, and autonomous underwater vehicles.
 
--   Update 2018 benthic sediment profile imaging (SPI) for Narragansett Bay. Expand SPI to other areas of the region (Salt Ponds and Little Narragansett Bay) and new sites of interest, including shallow water portions of the coastal ponds. SPI can provide an assessment of benthic habitat quality trends, particularly in the upper part of the Bay due to improved water quality.
+- Update 2018 benthic sediment profile imaging (SPI) for Narragansett Bay. Expand SPI to other areas of the region (Salt Ponds and Little Narragansett Bay) and new sites of interest, including shallow water portions of the coastal ponds. SPI can provide an assessment of benthic habitat quality trends, particularly in the upper part of the Bay due to improved water quality.
 
--   Update benthic sled camera monitoring in the Providence River Estuary.
+- Update benthic sled camera monitoring in the Providence River Estuary.
 
--   Synthesize artificial reef work that has been completed throughout the bay assessing the method and materials used, and if the reef has improved fish habitat in the area. Use this synthesis to develop an artificial reef plan to guide future work to focus on both habitat creation and resilience in high-erosion areas.
+- Synthesize artificial reef work that has been completed throughout the bay assessing the method and materials used, and if the reef has improved fish habitat in the area. Use this synthesis to develop an artificial reef plan to guide future work to focus on both habitat creation and resilience in high-erosion areas.
 
--   Implement the Macroalgae Monitoring Protocol developed by SEAC-RI to understand the seasonal abundance/distribution of drift and attached algae, habitat impacts from drift algae, and changes to algae due to stress.
+- Implement the Macroalgae Monitoring Protocol developed by SEAC-RI to understand the seasonal abundance/distribution of drift and attached algae, habitat impacts from drift algae, and changes to algae due to stress.
 
--   Explore using dredged materials to restore areas of exposed sediment containing high concentrations of contaminants.
+- Explore using dredged materials to restore areas of exposed sediment containing high concentrations of contaminants.
 
 ## Outputs
 
--   White papers synthesizing seagrass and artificial reef restoration efforts
+- White papers synthesizing seagrass and artificial reef restoration efforts
 
--   Updated Seagrass Site Suitability models
+- Updated Seagrass Site Suitability models
 
--   Updated seagrass, macroalgae, and benthic habitat monitoring protocols
+- Updated seagrass, macroalgae, and benthic habitat monitoring protocols
 
--   Updated and expanded SPI analysis
+- Updated and expanded SPI analysis
 
 ## Outcomes
 
--   Activated and coordinated local partners in assessment and restoration projects
+- Activated and coordinated local partners in assessment and restoration projects
 
--   Increased number of benthic habitat restoration projects
+- Increased number of benthic habitat restoration projects
 
--   More acres of benthic habitats restored
+- More acres of benthic habitats restored
 
--   Increased number of artificial reefs
+- Increased number of artificial reefs
 
 ## Indicators
 

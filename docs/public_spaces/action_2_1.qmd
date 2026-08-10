@@ -26,25 +26,25 @@ NBEP will help synthesize and communicate the science of environmental health ri
 
 ## Potential Projects
 
--   Increase public awareness of CSO alert systems.
+- Increase public awareness of CSO alert systems.
 
--   Create a public notification system for raw and partially treated sewage into Rhode Island waters.
+- Create a public notification system for raw and partially treated sewage into Rhode Island waters.
 
--   Coordinate design of shared, consistent multilingual educational materials warning of priority environmental health risks.
+- Coordinate design of shared, consistent multilingual educational materials warning of priority environmental health risks.
 
--   Track WWTF and CSO permits for compliance and notification of violations.
+- Track WWTF and CSO permits for compliance and notification of violations.
 
 ## Outputs
 
--   Notification system for raw and partially treated sewage in Rhode Island waters
+- Notification system for raw and partially treated sewage in Rhode Island waters
 
--   New multilingual alert materials for priority public health concerns
+- New multilingual alert materials for priority public health concerns
 
 ## Outcomes
 
--   Improved public health
+- Improved public health
 
--   Increased public awareness of water pollution and contamination problems and causes
+- Increased public awareness of water pollution and contamination problems and causes
 
 ## Indicators
 

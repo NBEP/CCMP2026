@@ -24,35 +24,35 @@ NBEP will support partners in the implementation of this action. In addition, NB
 
 ## Potential Projects
 
--   Compile a matrix of WWTFs with estimated pollutant loadings, major infrastructure projects, and track the status of permit compliance and project completion to foster community support and awareness.
+- Compile a matrix of WWTFs with estimated pollutant loadings, major infrastructure projects, and track the status of permit compliance and project completion to foster community support and awareness.
 
--   Continue to implement Narragansett Bay Commission’s Phase III CSO Project in RI.
+- Continue to implement Narragansett Bay Commission’s Phase III CSO Project in RI.
 
--   Continue to explore options for expanding the types of projects aligned with the CCMP that might benefit from participation in the Clean Water State Revolving Fund.
+- Continue to explore options for expanding the types of projects aligned with the CCMP that might benefit from participation in the Clean Water State Revolving Fund.
 
--   Support CSO operators to implement Long Term Control Plans and associated public outreach campaigns.
+- Support CSO operators to implement Long Term Control Plans and associated public outreach campaigns.
 
 ## Outputs
 
--   Report card identifying permit compliance or changes to pollution loading at WWTFs
+- Report card identifying permit compliance or changes to pollution loading at WWTFs
 
--   Treatment capacity upgraded/compliance achieved by WWTFs in the region
+- Treatment capacity upgraded/compliance achieved by WWTFs in the region
 
--   Continued implementation of Narragansett Bay Commission Phase III combined sewer overflow project
+- Continued implementation of Narragansett Bay Commission Phase III combined sewer overflow project
 
--   Annual WWTF tracking internship maintained for at least five years
+- Annual WWTF tracking internship maintained for at least five years
 
--   Improved access for municipalities to funding for infrastructure projects
+- Improved access for municipalities to funding for infrastructure projects
 
 ## Outcomes
 
--   Greater community awareness and support for wastewater treatment facility infrastructure projects
+- Greater community awareness and support for wastewater treatment facility infrastructure projects
 
--   Greater Clean Water Act compliance at WWTFs and in receiving waters
+- Greater Clean Water Act compliance at WWTFs and in receiving waters
 
--   More resilient WWTFs
+- More resilient WWTFs
 
--   Reduced wastewater pollution discharges to waterbodies and improved water quality
+- Reduced wastewater pollution discharges to waterbodies and improved water quality
 
 ## Indicators
 

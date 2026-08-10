@@ -8,13 +8,13 @@ This 2026 CCMP Revision is a regional call to action for shared efforts that can
 
 NBEP’s first CCMP was adopted in 1992, then updated in 2012 [@nbep2012]. In 2019, NBEP began work on this 10-year Revision. The program sought, obtained, and responded to broad input from scientists, resource managers, and environmental advocates through:
 
--   17 meetings attended by 150 individuals
+- 17 meetings attended by 150 individuals
 
--   two public surveys with 369 responses
+- two public surveys with 369 responses
 
--   30 formal presentations and hundreds of one-on-one meetings
+- 30 formal presentations and hundreds of one-on-one meetings
 
--   a dedicated website providing public access to planning materials and meeting invitations
+- a dedicated website providing public access to planning materials and meeting invitations
 
 NBEP’s process focused on priority actions that NBEP and its partners have the expertise and agency to complete within ten years, rather than long lists of aspirational actions. A crosswalk of the status of 2012 CCMP Actions versus 2026 CCMP Actions highlights the more focused approach ([Appendix C](appendix/appendix_c.qmd)).
 
@@ -53,7 +53,7 @@ With partner consensus, NBEP set four major Goals for People, Water, Habitat, an
 **2026 CCMP Revision Strategy by Action Plan**
 
 | **PEOPLE READY TO ACT** | **WATER QUALITY IMPROVEMENT** | **HABITAT PROTECTION AND RESTORATION** | **PUBLIC SPACES ACCESSIBLE TO ALL** |
-|------------------|------------------|------------------|------------------|
+|----|----|----|----|
 | VISION: Informed and engaged partners are empowered to implement the CCMP. | VISION: Waters support healthy ecosystems and communities by meeting their designated uses, including healthy fish and wildlife habitat, drinking water supply, fishing, shellfish harvesting, and recreation. | VISION: Resilient and connected landscapes and waterways support healthy habitats and wildlife and provide people with ecosystem services like clean air and water, flood protection, recreation, and sustainable harvest. | VISION: All communities enjoy their right to safe access to nature. |
 | GOAL: Provide foundational knowledge, capacity, and drivers for CCMP implementation. | GOAL: Improve water quality to support healthy ecosystems and communities. | GOAL: Restore and protect habitats to support wildlife and people. | GOAL: Ensure all communities realize long-term benefits of healthy watersheds. |
 | OBJECTIVE 1: Increase meaningful and useful partner and public engagement. | OBJECTIVE 1: Improve collection and use of water quality data for decision-making. | OBJECTIVE 1: Improve collection and use of habitat data for decision-making. | OBJECTIVE 1: Increase managed public access to nature. |
@@ -63,48 +63,48 @@ With partner consensus, NBEP set four major Goals for People, Water, Habitat, an
 
 ### Anatomy of an Action Brief
 
--   **Action Description and Statement of Need** – what partners and NBEP staff will do and why
+- **Action Description and Statement of Need** – what partners and NBEP staff will do and why
 
--   **Potential Projects** – specific actionable tasks needed to implement the action plan
+- **Potential Projects** – specific actionable tasks needed to implement the action plan
 
--   **Outputs** – products or services resulting from the action
+- **Outputs** – products or services resulting from the action
 
--   **Outcomes** – system changes expected from completing the action
+- **Outcomes** – system changes expected from completing the action
 
--   **State of the Watershed Indicators** – metrics by which change will be measured
+- **State of the Watershed Indicators** – metrics by which change will be measured
 
--   **Role of NBEP** – specifies the service(s) that NBEP staff will provide: convene, synthesize and communicate science, fund capacity and projects
+- **Role of NBEP** – specifies the service(s) that NBEP staff will provide: convene, synthesize and communicate science, fund capacity and projects
 
--   **Implementing Partners** – organizations that can lead or assist with action implementation due to their statutory authority, expertise, and anticipated work activities
+- **Implementing Partners** – organizations that can lead or assist with action implementation due to their statutory authority, expertise, and anticipated work activities
 
--   **Location** – specific watershed location, if any, where the action will be directed
+- **Location** – specific watershed location, if any, where the action will be directed
 
--   **Timeline for Initiation** – time frames for initiating the action: ongoing (initiated before 2025), short-term (1–3 years 2026–2029), medium-term (4–6 years 2030–2032), long-term (7–10 years 2033–2036)
+- **Timeline for Initiation** – time frames for initiating the action: ongoing (initiated before 2025), short-term (1–3 years 2026–2029), medium-term (4–6 years 2030–2032), long-term (7–10 years 2033–2036)
 
--   **Estimated Costs** – costs for all partners over 10 years estimated at five levels (2024 dollars):
+- **Estimated Costs** – costs for all partners over 10 years estimated at five levels (2024 dollars):
 
-    -   \$10K–500K (NBEP staff time, capacity-building and outreach grants)
+  - \$10K–500K (NBEP staff time, capacity-building and outreach grants)
 
-    -   \$500K–1M (convene partners, support research/modeling projects)
+  - \$500K–1M (convene partners, support research/modeling projects)
 
-    -   \$1M–5M (develop and implement regional plans)
+  - \$1M–5M (develop and implement regional plans)
 
-    -   \$5M–10M (project plans - designs and permits)
+  - \$5M–10M (project plans - designs and permits)
 
-    -   \$10M+ (infrastructure and restoration construction)
+  - \$10M+ (infrastructure and restoration construction)
 
--   **Potential Funding Sources** – organizations or grants with potential to fund projects
+- **Potential Funding Sources** – organizations or grants with potential to fund projects
 
 ### Supporting Documents
 
 Implementation of the CCMP Strategy is supported by several overarching NBEP guidance documents:
 
--   *The State of Narragansett Bay and Its Watershed* (2017, to be updated 2027) details the status and trends for a suite of 24 stressor and condition indicators and provides insights into the ecosystem health and resilience of the Narragansett Bay region.
+- *The State of Narragansett Bay and Its Watershed* (2017, to be updated 2027) details the status and trends for a suite of 24 stressor and condition indicators and provides insights into the ecosystem health and resilience of the Narragansett Bay region.
 
--   *NBEP Research Plan* (2024) created the Urban Waters Research Collaborative and guides NBEP’s scientific program, including setting targets for funding research to implement the CCMP.
+- *NBEP Research Plan* (2024) created the Urban Waters Research Collaborative and guides NBEP’s scientific program, including setting targets for funding research to implement the CCMP.
 
--   *NBEP Engagement Plan* (to be adopted by 2029) will specify guiding principles and strategies to convene and activate partners and key audiences on priority environmental issues and promote a regional identity.
+- *NBEP Engagement Plan* (to be adopted by 2029) will specify guiding principles and strategies to convene and activate partners and key audiences on priority environmental issues and promote a regional identity.
 
--   *NBEP Habitat Restoration Plan* (to be adopted by 2029) will outline opportunities to protect and restore key watershed and estuarine habitats.
+- *NBEP Habitat Restoration Plan* (to be adopted by 2029) will outline opportunities to protect and restore key watershed and estuarine habitats.
 
--   *NBEP Finance Plan* (to be adopted by 2029) will describe the strategy for NBEP’s long-term financial sustainability as well as catalyze fundraising and investments for projects that implement the CCMP.
+- *NBEP Finance Plan* (to be adopted by 2029) will describe the strategy for NBEP’s long-term financial sustainability as well as catalyze fundraising and investments for projects that implement the CCMP.

@@ -20,29 +20,29 @@ NBEP will lead development, metric refinement, and updates of environmental and 
 
 ## Potential Projects
 
--   Develop refined metrics, assess and update existing indicators, and create new environmental and socioeconomic indicators.
+- Develop refined metrics, assess and update existing indicators, and create new environmental and socioeconomic indicators.
 
--   Expand the geographic scope of all indicators to include the Rhode Island Coastal Ponds and Little Narragansett Bay watersheds.
+- Expand the geographic scope of all indicators to include the Rhode Island Coastal Ponds and Little Narragansett Bay watersheds.
 
--   Update *The State of Narragansett Bay and Its Watershed* report in 2027, emphasizing indicators that facilitate tracking CCMP goals and objectives.
+- Update *The State of Narragansett Bay and Its Watershed* report in 2027, emphasizing indicators that facilitate tracking CCMP goals and objectives.
 
 ## Outputs
 
--   Indicator updates
+- Indicator updates
 
--   New indicators, including socioeconomic indicators
+- New indicators, including socioeconomic indicators
 
--   Update of *The State of Narragansett Bay and Its Watershed* report
+- Update of *The State of Narragansett Bay and Its Watershed* report
 
--   Expanded geographic scope of indicators
+- Expanded geographic scope of indicators
 
 ## Outcomes
 
--   Improved understanding of environmental stressors and conditions in the region
+- Improved understanding of environmental stressors and conditions in the region
 
--   Improved capacity to track implementation of CCMP Actions
+- Improved capacity to track implementation of CCMP Actions
 
--   Improved understanding of human-ecosystem interactions
+- Improved understanding of human-ecosystem interactions
 
 ## Indicators
 

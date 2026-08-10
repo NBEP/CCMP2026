@@ -3,11 +3,10 @@ title: "Habitat Protection and Restoration Action Plan"
 lightbox: true
 ---
 
-+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|  |  |
+|----|----|
 | **Vision** | Resilient and connected landscapes and waterways support healthy habitats and wildlife and provide people with ecosystem services like clean air and water, flood protection, recreation, and sustainable harvest. |
-+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| **Goal**   | Restore and protect habitats that support wildlife and people.                                                                                                                                                     |
-+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **Goal** | Restore and protect habitats that support wildlife and people. |
 
 ## Priority Opportunities and Challenges
 
@@ -41,7 +40,7 @@ The Narragansett Bay region has over 4,000 miles of rivers and streams and 40,00
 
 The region’s industrial past has left thousands of dams, impoundments, and other barriers that reduce the connections between freshwater and saltwater systems. There are about 1,000 dams and many times that number of culverts in the Narragansett Bay region. These barriers may not only increase flood risk with increased precipitation, warm waters, and create slow-moving impoundments that harbor invasive aquatic plants, but many also block migration for important diadromous fish populations. By one estimate, every mile of river opened to fish passage can contribute more than \$500,000 in economic and social benefits [@usfws2011].
 
-![Coldwater streams in the Narragansett Bay region.](habitat/images/map_coldwater.png){#fig-habitat-coldwater fig-alt="Map of coldwater streams in the Narragansett Bay region. Coldwater streams are in purple, all other streams are in blue." width=50%}
+![Coldwater streams in the Narragansett Bay region.](habitat/images/map_coldwater.png){#fig-habitat-coldwater fig-alt="Map of coldwater streams in the Narragansett Bay region. Coldwater streams are in purple, all other streams are in blue." width="50%"}
 
 Regional partners have worked diligently and successfully to remove barriers to aquatic organism passage on the Narragansett Bay region’s two Wild and Scenic River networks, the Taunton and the Wood-Pawcatuck (see @nte-habitat-fishpassage), as well as on coastal rivers and streams throughout the region. Despite progress, many opportunities remain to capitalize on historic investments to restore and improve freshwater-saltwater connectivity for fish passage, flood resiliency, habitat restoration, and recreation, especially where deteriorating infrastructure can be removed or redesigned for multiple ecological, economic, and social co-benefits. Progress on these complex projects can be accelerated with proactive and collaborative decision-making (Actions: [Habitats-2.1](habitat/action_2_1.qmd) and [Habitat-2.2](habitat/action_2_2.qmd)).
 
@@ -61,7 +60,7 @@ Looking to headwater streams, in 2022, NBEP provided IIJA funds to the Wood-Pawc
 
 The Narragansett Bay region encompasses more than one million acres. About 200,000 acres are protected open space, including natural, agricultural, and recreational lands. More than 260,000 acres in the watershed have been identified as high ecological value, but 185,000 acres of these natural lands remain unprotected as of NBEP’s last regional assessment (Chapter 21 in @nbep2017). Coastal basins are the most urbanized, ranging from 65 to 85 percent urban lands. Impacts to forests are accelerating as suburban sprawl encroaches. For example, between 2001–2011, the Upper- and Middle-Taunton River Basins lost nine percent and 18 percent of their forest lands, respectively, to new development [@nbep2017]. Clear-cutting forests to build ground-mounted solar photovoltaic arrays is a growing concern, but there are opportunities to develop and implement land use policies to advance and balance habitat and floodplain protection as well as clean energy and housing needs [@fig-habitat-solar; @manion2023]. Development pressure points to the urgent need to proactively protect remaining lands with high ecological integrity.
 
-![Protected open space and solar arrays in the Narragansett Bay region (2024).](habitat/images/map_solar.png){#fig-habitat-solar fig-alt="Map of protected open space and solar arrays in the Narragnasett Bay region. Most of the solar arrays are less than 25 acres, but three of the solar arrays are larger than 100 acres." width=50%}
+![Protected open space and solar arrays in the Narragansett Bay region (2024).](habitat/images/map_solar.png){#fig-habitat-solar fig-alt="Map of protected open space and solar arrays in the Narragnasett Bay region. Most of the solar arrays are less than 25 acres, but three of the solar arrays are larger than 100 acres." width="50%"}
 
 ![Land use (2021) in Narragansett Bay region watersheds.](habitat/images/chart_land_use.png){#fig-habitat-landuse fig-alt="Three charts showing land use in Narragansett Bay, Little Narragansett Bay, and the Coastal Salt Ponds respectively. Narragansett Bay is 38% forest, 36% developed, 15% Wetlands, and 4% agriculture. Little Narragansett Bay is 57% forest, 18% wetlands, 13% Developed, adn 5% agriculture. The coastal salt ponds are 37% forest, 33% developed, 16% wetlands, and 4% agriculture."}
 
@@ -76,6 +75,8 @@ Warming water temperatures have reduced the number of cold-water river species a
 Protecting and restoring priority habitats in this Action Plan requires creating and updating restoration plans, implementing restoration projects to improve resilience and connectivity, and protecting existing natural lands through land use policy and acquisition. These efforts require coordinated planning and implementation across multiple geographical scales and political boundaries. Success also requires outreach to local conservation groups and municipalities to support staff capacity and share best practices.
 
 +----------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                            |                                                                                                                                                                                                  |
++============================================================================+==================================================================================================================================================================================================+
 | **Objectives**                                                             | **Actions**                                                                                                                                                                                      |
 +----------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Habitat-1. Improve collection and use of habitat data for decision-making. | *Biodiversity and Habitat Quality Monitoring:* Support, improve, and create efficiencies for monitoring and documenting biodiversity and habitat quality.                                        |
