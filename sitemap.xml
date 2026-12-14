@@ -1,147 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://nbep.github.io/CCMP2026/index.html</loc>
-    <lastmod>2026-08-10T15:50:38.933Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/habitat/action_3_2.html</loc>
-    <lastmod>2026-08-10T15:50:38.922Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/habitat/action_2_2.html</loc>
-    <lastmod>2026-08-10T15:50:38.922Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/habitat/action_3_1.html</loc>
-    <lastmod>2026-08-10T15:50:38.922Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/people/action_3_2.html</loc>
-    <lastmod>2026-08-10T15:50:38.928Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/people/action_2_2.html</loc>
-    <lastmod>2026-08-10T15:50:38.928Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/people/action_2_3.html</loc>
-    <lastmod>2026-08-10T15:50:38.928Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/people/action_2_1.html</loc>
-    <lastmod>2026-08-10T15:50:38.928Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/people_action_plan.html</loc>
-    <lastmod>2026-08-10T15:50:38.928Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/appendix/appendix_a.html</loc>
-    <lastmod>2026-08-10T15:50:38.922Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/water/action_3_2.html</loc>
-    <lastmod>2026-08-10T15:50:38.931Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/water/action_2_2.html</loc>
-    <lastmod>2026-08-10T15:50:38.931Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/water/action_4_1.html</loc>
-    <lastmod>2026-08-10T15:50:38.931Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/water/action_2_1.html</loc>
-    <lastmod>2026-08-10T15:50:38.931Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/water_action_plan.html</loc>
-    <lastmod>2026-08-10T15:50:38.933Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/public_spaces/action_1_3.html</loc>
-    <lastmod>2026-08-10T15:50:38.928Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/public_spaces/action_2_1.html</loc>
-    <lastmod>2026-08-10T15:50:38.928Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/about_region.html</loc>
-    <lastmod>2026-08-10T15:50:38.922Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/acronyms.html</loc>
-    <lastmod>2026-08-10T15:50:38.922Z</lastmod>
+    <loc>https://nbep.github.io/CCMP2026/docs/public_spaces_action_plan.html</loc>
+    <lastmod>2026-12-14T22:50:13.120Z</lastmod>
   </url>
   <url>
     <loc>https://nbep.github.io/CCMP2026/docs/about_nbep.html</loc>
-    <lastmod>2026-08-10T15:50:38.922Z</lastmod>
+    <lastmod>2026-12-14T22:50:13.111Z</lastmod>
   </url>
   <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/public_spaces/action_1_2.html</loc>
-    <lastmod>2026-08-10T15:50:38.928Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/public_spaces/action_1_1.html</loc>
-    <lastmod>2026-08-10T15:50:38.928Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/habitat_action_plan.html</loc>
-    <lastmod>2026-08-10T15:50:38.924Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/water/action_3_1.html</loc>
-    <lastmod>2026-08-10T15:50:38.931Z</lastmod>
+    <loc>https://nbep.github.io/CCMP2026/docs/acronyms.html</loc>
+    <lastmod>2026-12-14T22:50:13.111Z</lastmod>
   </url>
   <url>
     <loc>https://nbep.github.io/CCMP2026/docs/water/action_1_2.html</loc>
-    <lastmod>2026-08-10T15:50:38.931Z</lastmod>
+    <lastmod>2026-12-14T22:50:13.121Z</lastmod>
   </url>
   <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/water/action_1_1.html</loc>
-    <lastmod>2026-08-10T15:50:38.930Z</lastmod>
+    <loc>https://nbep.github.io/CCMP2026/docs/water/action_2_1.html</loc>
+    <lastmod>2026-12-14T22:50:13.121Z</lastmod>
   </url>
   <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/appendix/appendix_b.html</loc>
-    <lastmod>2026-08-10T15:50:38.922Z</lastmod>
+    <loc>https://nbep.github.io/CCMP2026/docs/water/action_3_1.html</loc>
+    <lastmod>2026-12-14T22:50:13.121Z</lastmod>
   </url>
   <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/appendix/appendix_c.html</loc>
-    <lastmod>2026-08-10T15:50:38.922Z</lastmod>
+    <loc>https://nbep.github.io/CCMP2026/docs/public_spaces/action_1_2.html</loc>
+    <lastmod>2026-12-14T22:50:13.119Z</lastmod>
   </url>
   <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/about_ccmp.html</loc>
-    <lastmod>2026-08-10T15:50:38.921Z</lastmod>
+    <loc>https://nbep.github.io/CCMP2026/docs/public_spaces/action_1_1.html</loc>
+    <lastmod>2026-12-14T22:50:13.118Z</lastmod>
   </url>
   <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/people/action_3_1.html</loc>
-    <lastmod>2026-08-10T15:50:38.928Z</lastmod>
+    <loc>https://nbep.github.io/CCMP2026/docs/about_region.html</loc>
+    <lastmod>2026-12-14T22:50:13.111Z</lastmod>
   </url>
   <url>
     <loc>https://nbep.github.io/CCMP2026/docs/people/action_1_2.html</loc>
-    <lastmod>2026-08-10T15:50:38.928Z</lastmod>
+    <lastmod>2026-12-14T22:50:13.118Z</lastmod>
   </url>
   <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/people/action_1_1.html</loc>
-    <lastmod>2026-08-10T15:50:38.926Z</lastmod>
+    <loc>https://nbep.github.io/CCMP2026/docs/people/action_2_1.html</loc>
+    <lastmod>2026-12-14T22:50:13.118Z</lastmod>
   </url>
   <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/habitat/action_2_1.html</loc>
-    <lastmod>2026-08-10T15:50:38.922Z</lastmod>
+    <loc>https://nbep.github.io/CCMP2026/docs/people/action_3_1.html</loc>
+    <lastmod>2026-12-14T22:50:13.118Z</lastmod>
   </url>
   <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/habitat/action_2_3.html</loc>
-    <lastmod>2026-08-10T15:50:38.922Z</lastmod>
+    <loc>https://nbep.github.io/CCMP2026/docs/appendix/appendix_b.html</loc>
+    <lastmod>2026-12-14T22:50:13.111Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/people_action_plan.html</loc>
+    <lastmod>2026-12-14T22:50:13.118Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/habitat/action_2_2.html</loc>
+    <lastmod>2026-12-14T22:50:13.112Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/habitat/action_3_2.html</loc>
+    <lastmod>2026-12-14T22:50:13.112Z</lastmod>
   </url>
   <url>
     <loc>https://nbep.github.io/CCMP2026/docs/habitat/action_1_1.html</loc>
-    <lastmod>2026-08-10T15:50:38.922Z</lastmod>
+    <lastmod>2026-12-14T22:50:13.111Z</lastmod>
   </url>
   <url>
-    <loc>https://nbep.github.io/CCMP2026/docs/public_spaces_action_plan.html</loc>
-    <lastmod>2026-08-10T15:50:38.930Z</lastmod>
+    <loc>https://nbep.github.io/CCMP2026/index.html</loc>
+    <lastmod>2026-12-14T22:50:13.124Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/habitat/action_3_1.html</loc>
+    <lastmod>2026-12-14T22:50:13.112Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/habitat/action_2_1.html</loc>
+    <lastmod>2026-12-14T22:50:13.112Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/habitat/action_2_3.html</loc>
+    <lastmod>2026-12-14T22:50:13.112Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/about_ccmp.html</loc>
+    <lastmod>2026-12-14T22:50:13.110Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/appendix/appendix_a.html</loc>
+    <lastmod>2026-12-14T22:50:13.111Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/people/action_1_1.html</loc>
+    <lastmod>2026-12-14T22:50:13.116Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/people/action_3_2.html</loc>
+    <lastmod>2026-12-14T22:50:13.118Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/people/action_2_2.html</loc>
+    <lastmod>2026-12-14T22:50:13.118Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/people/action_2_3.html</loc>
+    <lastmod>2026-12-14T22:50:13.118Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/public_spaces/action_1_3.html</loc>
+    <lastmod>2026-12-14T22:50:13.119Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/public_spaces/action_2_1.html</loc>
+    <lastmod>2026-12-14T22:50:13.119Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/water/action_1_1.html</loc>
+    <lastmod>2026-12-14T22:50:13.120Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/water/action_3_2.html</loc>
+    <lastmod>2026-12-14T22:50:13.121Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/water/action_2_2.html</loc>
+    <lastmod>2026-12-14T22:50:13.121Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/water/action_4_1.html</loc>
+    <lastmod>2026-12-14T22:50:13.121Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/water_action_plan.html</loc>
+    <lastmod>2026-12-14T22:50:13.124Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nbep.github.io/CCMP2026/docs/habitat_action_plan.html</loc>
+    <lastmod>2026-12-14T22:50:13.113Z</lastmod>
   </url>
 </urlset>
