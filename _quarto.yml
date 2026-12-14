@@ -1,7 +1,6 @@
 project:
   title: "2026 CCMP"
   type: website
-  lang: en
 
 execute:
   freeze: auto
